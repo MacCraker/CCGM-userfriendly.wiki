@@ -1,0 +1,1 @@
+This wiki details how to use CCGM, configuration options, and anything else you should know about using CCGM.
